@@ -1,2 +1,2 @@
-# lie-detector-
-based on your keyboard typing :)
+[![Binder](https://mybinder.org)](https://mybinder.org)
+
